@@ -1,0 +1,21 @@
+# Archivos de compilación
+*.class
+*.jar
+*.war
+*.ear
+
+# Carpetas de compilación
+/bin/
+/build/
+/target/
+
+# Archivos de NetBeans / Eclipse / VS Code
+.classpath
+.project
+.settings/
+.idea/
+.vscode/
+
+# Otros temporales
+*.log
+*.tmp
